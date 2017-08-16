@@ -1,1 +1,2 @@
-Welcome to the MIxS wiki!
+MIxS History
+See page 8
