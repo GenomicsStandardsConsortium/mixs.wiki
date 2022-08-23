@@ -32,9 +32,10 @@ All works to be incorporated into any MIxS standards should be recorded in the G
 
 ### Updates to existing TERMS:
 When a term is found to be in need of updating the person making the request should create a GitHub issue ticket here: https://github.com/GenomicsStandardsConsortium/mixs/issues/new/choose using the "Update Term request" template. 
-The user should provide; the details of the term as it currently exists in the SoT, the details of what they think it should be changed too (if they have a suggestion), along with a comment as to why they believe the change is required and what challenge the change will address, any other context and comments may also be added.
+The user should provide; the details of the term as it currently exists in the SoT (Source of Truth), the details of what they think it should be changed too (if they have a suggestion), along with a comment as to why they believe the change is required and what challenge the change will address, any other context and comments may also be added.
 The term update template automatically adds the "TermUpdate" label to the issue, but users may also add the appropriate Checklist or Package label if the term changes are specific to one of those.
 The CIG will check for and address any new tickets, at the latest, during the next CIG monthly call. If members have time tickets maybe addressed between calls with any edits/changes being confirmed with the group at the next call.
+A CIG member will make branch of the repo (which contains the Schemasheets TSV files); make the relevant update in the TSV file; 
 
 
 ### Updates to existing PACKAGES:
